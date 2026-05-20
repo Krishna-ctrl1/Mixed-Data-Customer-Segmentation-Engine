@@ -13,12 +13,14 @@ A premium, modern, end-to-end customer segmentation web application. This engine
 
 ## 📸 Screenshots
 
-| 1. Dataset Ingest & Schema Settings | 2. Dynamic Segment Visualizations & Persona Cards |
+| 1. Application Header & Banner | 2. Dataset Ingestion & Engine Settings |
 |:---:|:---:|
-| ![Dataset Ingestion & Schema Settings](screenshots/ingest_settings.png) | ![Interactive Segment Visualizations](screenshots/segment_visuals.png) |
+| ![Application Header](screenshots/app_header.png) | ![Dataset Ingestion & Settings](screenshots/ingest_and_settings.png) |
+| **3. Analytics Dashboard - Part 1 (Distribution & PCA)** | **4. Analytics Dashboard - Part 2 (Metrics & Personas)** |
+| ![Analytics Dashboard 1](screenshots/analytics_dashboard_1.png) | ![Analytics Dashboard 2](screenshots/analytics_dashboard_2.png) |
 
 > [!TIP]
-> *To display your screenshots in the README, create a folder named `screenshots/` in the project root and save the images you captured as `ingest_settings.png` and `segment_visuals.png`.*
+> *To display your screenshots in the README, save the 4 images you captured inside the `screenshots/` directory using the filenames `app_header.png`, `ingest_and_settings.png`, `analytics_dashboard_1.png`, and `analytics_dashboard_2.png` respectively.*
 
 ---
 
