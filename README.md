@@ -19,8 +19,6 @@ A premium, modern, end-to-end customer segmentation web application. This engine
 | **3. Analytics Dashboard - Part 1 (Distribution & PCA)** | **4. Analytics Dashboard - Part 2 (Metrics & Personas)** |
 | ![Analytics Dashboard 1](screenshots/analytics_dashboard_1.png) | ![Analytics Dashboard 2](screenshots/analytics_dashboard_2.png) |
 
-> [!TIP]
-> *To display your screenshots in the README, save the 4 images you captured inside the `screenshots/` directory using the filenames `app_header.png`, `ingest_and_settings.png`, `analytics_dashboard_1.png`, and `analytics_dashboard_2.png` respectively.*
 
 ---
 
